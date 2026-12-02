@@ -1,0 +1,7 @@
+/* TEAM */
+Designed & Developed by Kaushik AI Labs — https://www.kaushikailabs.com
+
+/* SITE */
+Demo: Akshita & Jack — A Storybook Wedding (design concept)
+Standards: HTML5, CSS3, vanilla JavaScript
+Artwork: original inline SVG illustrations; photos from Wikimedia Commons (see credits section)

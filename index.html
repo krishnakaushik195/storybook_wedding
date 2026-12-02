@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<!-- Designed & Developed by Kaushik AI Labs — https://www.kaushikailabs.com -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akshita &amp; Jack — A Storybook Wedding · Belmont Manor, Maryland</title>
+  <meta name="description" content="A storybook wedding website concept for Akshita Chandra &amp; Jack Bloomberg: a Hindu–Jewish garden ceremony beneath a mandap-chuppah at Belmont Manor, Maryland." />
+  <meta name="author" content="Kaushik AI Labs" />
+  <meta name="theme-color" content="#2f6b4f" />
+  <link rel="author" href="humans.txt" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Lora:ital,wght@0,400;0,600;1,400&family=Caveat:wght@600&family=Noto+Serif+Devanagari:wght@600&family=Noto+Serif+Hebrew:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-locked">
+  <!-- Shared SVG symbols -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="emblem" viewBox="0 0 120 120">
+        <circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="60" cy="60" r="50" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 5"/>
+        <polygon points="60,16 98,82 22,82" fill="none" stroke="#b3122e" stroke-width="4" stroke-linejoin="round"/>
+        <polygon points="60,104 22,38 98,38" fill="none" style="stroke: var(--emblem-green, #2f6b4f)" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M60 46 C66 54 66 62 60 72 C54 62 54 54 60 46 Z" fill="#e8618c"/>
+        <path d="M60 72 C52 66 46 64 42 66 C46 72 52 74 60 72 Z M60 72 C68 66 74 64 78 66 C74 72 68 74 60 72 Z" fill="#f39c1e"/>
+      </symbol>
+      <symbol id="cat" viewBox="0 0 60 60">
+        <path d="M14 56 C10 40 14 28 22 24 L20 10 L28 18 L36 18 L42 10 L40 24 C48 30 50 42 46 56 Z" fill="#2a1a14"/>
+        <path d="M46 52 C56 50 58 40 52 34" fill="none" stroke="#2a1a14" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="26" cy="30" r="2.6" fill="#f3c74b"/><circle cx="36" cy="30" r="2.6" fill="#f3c74b"/>
+        <path d="M29 35 L31 37 L33 35" fill="none" stroke="#e8618c" stroke-width="1.6" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="booti" viewBox="0 0 40 40">
+        <g fill="#b3122e"><circle cx="20" cy="12" r="5"/><circle cx="28" cy="20" r="5"/><circle cx="20" cy="28" r="5"/><circle cx="12" cy="20" r="5"/></g>
+        <circle cx="20" cy="20" r="4" fill="#f39c1e"/>
+        <path d="M6 6 Q12 4 13 10 Q7 11 6 6 Z M34 34 Q28 36 27 30 Q33 29 34 34 Z" fill="#2f6b4f"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Book cover intro ===== -->
+  <div class="book-intro" id="bookIntro">
+    <div class="book">
+      <div class="book__page">
+        <p class="book__page-kicker">A wedding storybook</p>
+        <p class="book__page-text">for two families, two traditions,<br />and one garden in Maryland.</p>
+      </div>
+      <div class="book__cover">
+        <div class="book__cover-inner">
+          <svg class="book__emblem" aria-hidden="true"><use href="#emblem"/></svg>
+          <p class="book__title">Akshita <span>&amp;</span> Jack</p>
+          <p class="book__subtitle">A Storybook Wedding</p>
+          <button class="btn btn--gold" id="openBook" type="button">📖 Open the book</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reading ribbon -->
+  <div class="ribbon" aria-hidden="true"><span id="ribbonFill"></span></div>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="Akshita and Jack, back to the title page">A <span>&amp;</span> J</a>
+    <nav class="nav" aria-label="Chapters">
+      <a href="#contents">Contents</a>
+      <a href="#ch1">Story</a>
+      <a href="#ceremony">Ceremony</a>
+      <a href="#heirlooms">Heirlooms</a>
+      <a href="#party">Party</a>
+      <a href="#invitation">Invitation</a>
+      <a href="#rsvp" class="nav__cta">RSVP</a>
+    </nav>
+    <p class="cat-counter" id="catCounter" aria-live="polite" title="Find the hidden cats on every page">🐈 <span id="catCount">0</span>/6</p>
+  </header>
+
+  <main id="main">
+    <!-- ===== Title page ===== -->
+    <section class="title-page" id="top">
+      <div class="title-page__frame">
+        <div class="title-page__text">
+          <svg class="title-page__emblem" aria-hidden="true"><use href="#emblem"/></svg>
+          <p class="title-page__greet"><span lang="hi">शुभ विवाह</span> · <span lang="he" dir="rtl">מזל טוב</span></p>
+          <h1>Akshita Chandra<span class="amp">&amp;</span>Jack Bloomberg</h1>
+          <p class="title-page__sub">A Hindu–Jewish garden wedding beneath one canopy</p>
+          <p class="badges">
+            <span>✅ Married · June 2026</span>
+            <span>🌳 Belmont Manor, Elkridge, Maryland</span>
+          </p>
+          <p class="title-page__hint">Psst — six cats are hiding in this book. Can you find them all?</p>
+        </div>
+        <figure class="arch-photo">
+          <img src="images/belmont-garden.jpg" alt="Formal gardens at Belmont Manor with a round bed of red flowers on a green lawn" />
+          <figcaption>The gardens of Belmont Manor</figcaption>
+          <button class="cat cat--title" type="button" data-cat="1" aria-label="A hidden cat! Click to find it"><svg aria-hidden="true"><use href="#cat"/></svg></button>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== Countdown pocket watch ===== -->
+    <section class="watch-band" aria-label="Wedding countdown — finished">
+      <div class="watch" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <circle cx="100" cy="104" r="86" fill="#f8efdc" stroke="#c99a2e" stroke-width="10"/>
+          <circle cx="100" cy="104" r="74" fill="none" stroke="#2a1a14" stroke-width="1" stroke-dasharray="1 10.6"/>
+          <rect x="90" y="4" width="20" height="16" rx="5" fill="#c99a2e"/>
+          <g font-family="Fraunces, serif" font-size="16" fill="#2a1a14" text-anchor="middle"><text x="100" y="44">XII</text><text x="162" y="109">III</text><text x="100" y="174">VI</text><text x="38" y="109">IX</text></g>
+          <g id="hourHand"><path d="M100 104 L100 64" stroke="#2a1a14" stroke-width="6" stroke-linecap="round"/></g>
+          <g id="minuteHand"><path d="M100 104 L100 42" stroke="#b3122e" stroke-width="3.5" stroke-linecap="round"/></g>
+          <circle cx="100" cy="104" r="6" fill="#c99a2e"/>
+        </svg>
+      </div>
+      <div class="watch-band__text">
+        <p class="watch-band__label">Counting down to the big day…</p>
+        <div class="countdown" id="countdown">
+          <div><span id="cdDays">000</span><small>days</small></div>
+          <div><span id="cdHours">00</span><small>hours</small></div>
+          <div><span id="cdMins">00</span><small>mins</small></div>
+          <div><span id="cdSecs">00</span><small>secs</small></div>
+        </div>
+        <p class="watch-band__done" id="cdDone">The wait is over — Akshita &amp; Jack are married! 🎉</p>
+      </div>
+    </section>
+
+    <!-- ===== Contents ===== -->
+    <section class="page page--contents" id="contents">
+      <div class="page__inner">
+        <h2 class="page__title">Contents</h2>
+        <ol class="toc">
+          <li><a href="#ch1"><span>I. Two Hometowns</span><i></i><b>1</b></a></li>
+          <li><a href="#ch2"><span>II. The Most Romantic Nasal Swab</span><i></i><b>2</b></a></li>
+          <li><a href="#ch3"><span>III. Two Cats Under the Patio</span><i></i><b>3</b></a></li>
+          <li><a href="#ch4"><span>IV. Long-Distance Weekends</span><i></i><b>4</b></a></li>
+          <li><a href="#ch5"><span>V. “Duh.”</span><i></i><b>5</b></a></li>
+          <li><a href="#ceremony"><span>VI. One Canopy, Two Traditions</span><i></i><b>6</b></a></li>
+          <li><a href="#heirlooms"><span>VII. Three Generations of Gold</span><i></i><b>7</b></a></li>
+          <li><a href="#party"><span>VIII. Bhel Puri &amp; a Pimlico Julep</span><i></i><b>8</b></a></li>
+          <li><a href="#invitation"><span>Epilogue: The Invitation</span><i></i><b>9</b></a></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Chapter I ===== -->
+    <section class="spread" id="ch1">
+      <div class="spread__art">
+        <figure class="plate plate--tilt-l">
+          <button class="plate__zoom" type="button" data-full="images/prayagraj-sangam.jpg" data-caption="Boats on the water at the Triveni Sangam in Prayagraj (Allahabad), where Akshita grew up.">
+            <img src="images/prayagraj-sangam.jpg" alt="Wooden boats on the calm water of the Triveni Sangam in Prayagraj at dusk" loading="lazy" />
+          </button>
+          <figcaption>Allahabad (Prayagraj), Uttar Pradesh</figcaption>
+        </figure>
+        <figure class="plate plate--small plate--tilt-r">
+          <button class="plate__zoom" type="button" data-full="images/baltimore-harbor.jpg" data-caption="Baltimore's Inner Harbor — Jack's hometown, and later the setting of a very unusual first date.">
+            <img src="images/baltimore-harbor.jpg" alt="Baltimore's Inner Harbor with tall ships and city towers" loading="lazy" />
+          </button>
+          <figcaption>Baltimore, Maryland</figcaption>
+        </figure>
+      </div>
+      <div class="spread__text">
+        <p class="chapter-no">Chapter I</p>
+        <h2>Two Hometowns</h2>
+        <p class="dropcap">Once upon a time, a girl grew up in Allahabad, admiring the Banarasi silk saris of her mother, her aunt and her grandmother. Nearly eight thousand miles away, a boy grew up in Baltimore.</p>
+        <p>In 2019, Akshita moved to Baltimore to study for an MFA in graphic design. She didn't know it yet, but the city was about to become the place where her parents would one day meet Jack.</p>
+        <span class="folio">1</span>
+      </div>
+    </section>
+
+    <!-- ===== Chapter II ===== -->
+    <section class="spread spread--flip" id="ch2">
+      <div class="spread__art">
+        <figure class="plate plate--wide">
+          <button class="plate__zoom" type="button" data-full="images/baltimore-harbor.jpg" data-caption="The Inner Harbor in Baltimore, where the couple sat in the winter cold after their first date.">
+            <img src="images/baltimore-harbor.jpg" alt="Boats on Baltimore's Inner Harbor beneath city towers" loading="lazy" />
+          </button>
+          <figcaption>Inner Harbor, winter 2021</figcaption>
+          <button class="cat cat--plate" type="button" data-cat="2" aria-label="A hidden cat! Click to find it"><svg aria-hidden="true"><use href="#cat"/></svg></button>
+        </figure>
+        <div class="note note--mask" aria-hidden="true">😷 + 😷 = 💕</div>
+      </div>
+      <div class="spread__text">
+        <p class="chapter-no">Chapter II</p>
+        <h2>The Most Romantic Nasal Swab</h2>
+        <p class="dropcap">They met on a dating app in 2021, in the middle of the pandemic. After weeks of daily conversations, they agreed on a first date at the only place that made sense: a local COVID testing site.</p>
+        <p>After what Akshita calls “a romantic nasal swab”, they sat beside the Inner Harbor in the winter cold, talking through their masks. All she could see were his grey-blue eyes. Two negative tests later came date number two — takeaway and <em>Brooklyn Nine-Nine</em>.</p>
+        <span class="folio">2</span>
+      </div>
+    </section>
+
+    <!-- ===== Chapter III ===== -->
+    <section class="spread" id="ch3">
+      <div class="spread__art spread__art--illustration">
+        <div class="patio" aria-hidden="true">
+          <svg viewBox="0 0 320 220">
+            <rect x="0" y="150" width="320" height="70" fill="#d8c3a0"/>
+            <g stroke="#b99f77" stroke-width="2"><line x1="0" y1="172" x2="320" y2="172"/><line x1="0" y1="196" x2="320" y2="196"/><line x1="80" y1="150" x2="80" y2="220"/><line x1="160" y1="150" x2="160" y2="220"/><line x1="240" y1="150" x2="240" y2="220"/></g>
+            <rect x="40" y="40" width="240" height="110" fill="#f3e6cf" stroke="#2a1a14" stroke-width="3"/>
+            <rect x="70" y="64" width="60" height="60" fill="#bfe0d0" stroke="#2a1a14" stroke-width="3"/>
+            <rect x="190" y="64" width="60" height="86" fill="#2f6b4f" stroke="#2a1a14" stroke-width="3"/>
+            <path d="M30 40 L160 4 L290 40 Z" fill="#b3122e" stroke="#2a1a14" stroke-width="3" stroke-linejoin="round"/>
+            <g class="patio__cat patio__cat--a"><use href="#cat" x="96" y="150" width="56" height="56"/></g>
+            <g class="patio__cat patio__cat--b"><use href="#cat" x="150" y="156" width="48" height="48"/></g>
+          </svg>
+          <p class="note">Two new roommates, found under the patio</p>
+        </div>
+      </div>
+      <div class="spread__text">
+        <p class="chapter-no">Chapter III</p>
+        <h2>Two Cats Under the Patio</h2>
+        <p class="dropcap">With restaurants mostly closed, they spent months talking for hours and getting to know each other's friends. Later that year Jack bought a house, and Akshita helped him move in.</p>
+        <p>The house came with a surprise: two cats living beneath the patio. They adopted both — and one of them, Cosmo, would later give everyone a fright on the wedding morning (he's fine!).</p>
+        <span class="folio">3</span>
+      </div>
+    </section>
+
+    <!-- ===== Chapter IV ===== -->
+    <section class="spread spread--flip" id="ch4">
+      <div class="spread__art">
+        <figure class="plate plate--tilt-r">
+          <button class="plate__zoom" type="button" data-full="images/brooklyn-bridge.jpg" data-caption="The Brooklyn Bridge — after a year of long-distance weekends, the couple settled in Brooklyn in October 2024.">
+            <img src="images/brooklyn-bridge.jpg" alt="The Brooklyn Bridge's cables and walkway with the Manhattan skyline at dusk" loading="lazy" />
+          </button>
+          <figcaption>Brooklyn Bridge</figcaption>
+        </figure>
+        <figure class="plate plate--small plate--tilt-l">
+          <button class="plate__zoom" type="button" data-full="images/brooklyn-brownstone.jpg" data-caption="Brownstones in Brooklyn Heights.">
+            <img src="images/brooklyn-brownstone.jpg" alt="Brick brownstone townhouses in Brooklyn" loading="lazy" />
+          </button>
+          <figcaption>Home, Brooklyn</figcaption>
+        </figure>
+      </div>
+      <div class="spread__text">
+        <p class="chapter-no">Chapter IV</p>
+        <h2>Long-Distance Weekends</h2>
+        <p class="dropcap">In 2023, a fellowship at <em>The New York Times</em> took Akshita to New York. What followed was a year of long-distance weekends between two cities.</p>
+        <p>In October 2024, they finally settled in Brooklyn together — a designer and illustrator, an attorney and mediator, and two cats from under a patio.</p>
+        <button class="cat cat--text" type="button" data-cat="3" aria-label="A hidden cat! Click to find it"><svg aria-hidden="true"><use href="#cat"/></svg></button>
+        <span class="folio">4</span>
+      </div>
+    </section>
+
+    <!-- ===== Chapter V ===== -->
+    <section class="spread" id="ch5">
+      <div class="spread__art spread__art--illustration">
+        <div class="polaroids" aria-hidden="true">
+          <div class="polaroid"><span>🕯️</span><p>Candles</p></div>
+          <div class="polaroid"><span>💐</span><p>Flowers</p></div>
+          <div class="polaroid"><span>📸</span><p>Our photos — each with a memory on the back</p></div>
+        </div>
+        <p class="speech">“Do you want to get married?”<br /><strong>“Duh.”</strong></p>
+      </div>
+      <div class="spread__text">
+        <p class="chapter-no">Chapter V</p>
+        <h2>“Duh.”</h2>
+        <p class="dropcap">On a trip to India, Jack quietly asked Akshita's parents and elder sister for their blessing. Back in Brooklyn, one January, he reserved the back patio of a favourite restaurant and filled it with candles, flowers and photographs of their relationship — each with a handwritten memory on the reverse.</p>
+        <p>After an emotional speech, he asked if she wanted to get married. She answered, “duh.” In his nerves, he forgot to put the ring on her finger.</p>
+        <span class="folio">5</span>
+      </div>
+    </section>
+
+    <!-- ===== Chapter VI — Ceremony ===== -->
+    <section class="ceremony" id="ceremony">
+      <div class="ceremony__head">
+        <p class="chapter-no">Chapter VI</p>
+        <h2>One Canopy, Two Traditions</h2>
+        <p>June 2026 · Belmont Manor, Elkridge, Maryland</p>
+      </div>
+
+      <div class="ceremony__intro">
+        <figure class="plate plate--tilt-l">
+          <button class="plate__zoom" type="button" data-full="images/belmont-exterior.jpg" data-caption="Belmont Manor in Elkridge, Maryland — the couple chose its gardens, near Baltimore, so their families could spend an afternoon outdoors.">
+            <img src="images/belmont-exterior.jpg" alt="The cream-coloured historic house at Belmont Manor with green shutters and a lawn" loading="lazy" />
+          </button>
+          <figcaption>Belmont Manor</figcaption>
+        </figure>
+        <div class="ceremony__story">
+          <p class="dropcap">Beneath the shade of two trees, Akshita and Jack stood under a wooden canopy that borrowed equally from the Hindu <strong>mandap</strong> and the Jewish <strong>chuppah</strong>. Draped over it were prayer shawls from Jack's family and colourful floral strings handmade by an artist in upstate New York.</p>
+          <p>Neither wanted a conventional religious ceremony, so one of Jack's childhood best friends officiated. Akshita walked down the aisle with both her parents, to a string-trio arrangement of <em>Selfless</em> by The Strokes — and they left to <em>Kuch Kuch Hota Hai</em>, under a shower of dried petals.</p>
+        </div>
+      </div>
+
+      <h3 class="rituals__title">The rituals, side by side</h3>
+      <div class="rituals">
+        <article class="ritual ritual--hindu">
+          <img src="images/jaimala.jpg" alt="A bride and groom exchanging flower garlands" loading="lazy" />
+          <p class="ritual__tag">Hindu</p>
+          <h4>Swasti Vachan &amp; jaimalas</h4>
+          <p>Akshita's mother chanted the <strong>Swasti Vachan</strong> mantra in Sanskrit. Instead of rings, the couple exchanged fresh floral <strong>jaimalas</strong> (garlands).</p>
+          <p class="ritual__script" lang="sa">स्वस्ति</p>
+        </article>
+        <div class="ritual-joint" aria-hidden="true">
+          <svg><use href="#emblem"/></svg>
+          <p>with English translations of both</p>
+        </div>
+        <article class="ritual ritual--jewish">
+          <img src="images/kiddush-cup.jpg" alt="An ornate silver Kiddush cup" loading="lazy" />
+          <p class="ritual__tag">Jewish</p>
+          <h4>Seven Blessings &amp; the Kiddush cup</h4>
+          <p>Jack's mother and a groomsman recited the <strong>Seven Blessings</strong> in Hebrew, and the couple drank from an heirloom <strong>Kiddush cup</strong>.</p>
+          <p class="ritual__script" lang="he" dir="rtl">שבע ברכות</p>
+        </article>
+      </div>
+
+      <div class="glass">
+        <figure class="plate plate--small plate--tilt-r">
+          <button class="plate__zoom" type="button" data-full="images/broken-glass.jpg" data-caption="A broken wedding glass, kept as a keepsake in a Jewish home.">
+            <img src="images/broken-glass.jpg" alt="Shards of a broken wedding glass kept in a display box" loading="lazy" />
+          </button>
+          <figcaption>A keepsake wedding glass</figcaption>
+        </figure>
+        <div>
+          <h4>And then… they broke the glass <em>together</em></h4>
+          <p>Traditionally the groom breaks the glass alone. Akshita and Jack did it side by side — a new tradition of their own. Try it:</p>
+          <button class="btn btn--red" id="breakGlass" type="button">🥂 Break the glass</button>
+          <p class="glass__result" id="glassResult" aria-live="polite"></p>
+        </div>
+        <button class="cat cat--flowers" type="button" data-cat="4" aria-label="A hidden cat! Click to find it"><svg aria-hidden="true"><use href="#cat"/></svg></button>
+      </div>
+
+      <figure class="painting">
+        <button class="plate__zoom" type="button" data-full="images/chuppah-museum.jpg" data-caption="A historic painting of a Jewish wedding under a chuppah, Hungarian Jewish Museum.">
+          <img src="images/chuppah-museum.jpg" alt="A framed historic painting of a Jewish wedding beneath a chuppah" loading="lazy" />
+        </button>
+        <figcaption>The chuppah tradition, as painted generations ago — Hungarian Jewish Museum</figcaption>
+      </figure>
+    </section>
+
+    <!-- ===== Chapter VII — Heirlooms ===== -->
+    <section class="spread spread--flip" id="heirlooms">
+      <div class="spread__art">
+        <figure class="plate plate--tilt-l">
+          <button class="plate__zoom" type="button" data-full="images/banarasi-weaver.jpg" data-caption="A Banarasi weaver at the loom — the craft behind the handwoven silk Akshita grew up admiring.">
+            <img src="images/banarasi-weaver.jpg" alt="A weaver working on a Banarasi silk sari at a loom" loading="lazy" />
+          </button>
+          <figcaption>Banarasi silk on the loom</figcaption>
+        </figure>
+        <figure class="plate plate--small plate--tilt-r">
+          <button class="plate__zoom" type="button" data-full="images/varanasi-ghat.jpg" data-caption="Morning at Scindia Ghat, Varanasi — home of Banarasi silk.">
+            <img src="images/varanasi-ghat.jpg" alt="Boats and ghats along the Ganges in Varanasi in the morning haze" loading="lazy" />
+          </button>
+          <figcaption>Varanasi</figcaption>
+        </figure>
+      </div>
+      <div class="spread__text">
+        <p class="chapter-no">Chapter VII</p>
+        <h2>Three Generations of Gold</h2>
+        <p class="dropcap">Akshita wore a red handwoven Banarasi lehenga by Tilfi Banaras, its silk woven with deer, peacocks and cranes inside a gold lotus border. Her jewellery was a nearly 100-year-old navratan jadau set, bought by her maternal grandmother and worn by her mother at her own wedding.</p>
+        <blockquote>“Wearing the same pieces felt like carrying three generations of our family's history into the ceremony.”</blockquote>
+        <p>Jack wore a watch passed down from his father — and later swapped it for a Titan watch, a gift from Akshita's father.</p>
+        <span class="folio">7</span>
+      </div>
+    </section>
+
+    <!-- ===== Chapter VIII — Party ===== -->
+    <section class="party" id="party">
+      <div class="party__head">
+        <p class="chapter-no">Chapter VIII</p>
+        <h2>Bhel Puri &amp; a Pimlico Julep</h2>
+        <p>They scheduled their portraits before the ceremony, so they could actually attend their own cocktail hour.</p>
+      </div>
+      <div class="menu">
+        <article class="menu__item">
+          <img src="images/bhel-puri.jpg" alt="A bowl of bhel puri" loading="lazy" />
+          <h4>Bhel puri cones</h4><p>Served under the summer sun, with parasols and hand fans for every guest.</p>
+        </article>
+        <article class="menu__item">
+          <img src="images/pani-puri.jpg" alt="A plate of pani puri with a bowl of spiced water" loading="lazy" />
+          <h4>Pani puri shots</h4><p>Indian appetisers for a Maryland garden.</p>
+        </article>
+        <article class="menu__item">
+          <img src="images/pimlico.jpg" alt="The clubhouse and grandstands at Pimlico Race Course" loading="lazy" />
+          <h4>Soju Sharbat &amp; Pimlico Julep</h4><p>Two signature cocktails by Jack's friends — the julep named after Baltimore's famous racecourse.</p>
+        </article>
+        <article class="menu__item">
+          <img src="images/dhol.jpg" alt="Dhol drummers performing on a stage" loading="lazy" />
+          <h4>Dhol meets DJ</h4><p>A dhol player joined the DJ, mixing Bollywood and Western hits for every generation.</p>
+        </article>
+      </div>
+      <div class="napkins">
+        <figure class="plate plate--tilt-r">
+          <button class="plate__zoom" type="button" data-full="images/block-printing.jpg" data-caption="Hand block printing in Bagru, Rajasthan — the craft behind the colourful printed napkins at every table.">
+            <img src="images/block-printing.jpg" alt="A woman hand block-printing fabric at a long table in Bagru village" loading="lazy" />
+          </button>
+          <figcaption>Hand block printing, Bagru</figcaption>
+        </figure>
+        <div>
+          <h4>The napkin wave</h4>
+          <p>Akshita's mother arranged colourful block-printed napkins from India — a different pattern on every table. When the newlyweds entered the reception tent, every guest waved one overhead. Give it a go:</p>
+          <button class="btn btn--green" id="napkinWave" type="button">🎉 Wave the napkins</button>
+          <div class="napkin-row" id="napkinRow" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <button class="cat cat--napkin" type="button" data-cat="5" aria-label="A hidden cat! Click to find it"><svg aria-hidden="true"><use href="#cat"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Epilogue — Invitation (gatefold) ===== -->
+    <section class="invite-section" id="invitation">
+      <div class="invite-section__head">
+        <p class="chapter-no">Epilogue</p>
+        <h2>The Invitation</h2>
+        <p>Akshita's real invitations were inspired by block-printed textiles, with a watch dial and a cat hidden among the flowers. Here is our storybook take — open the gatefold.</p>
+      </div>
+      <div class="gatefold" id="gatefold">
+        <div class="gatefold__center">
+          <svg class="gatefold__emblem" aria-hidden="true"><use href="#emblem"/></svg>
+          <p class="gatefold__greet"><span lang="hi">शुभ विवाह</span> · <span lang="he" dir="rtl">מזל טוב</span></p>
+          <p class="gatefold__small">Together with their families</p>
+          <p class="gatefold__names">Akshita Chandra<br /><span>&amp;</span><br />Jack Bloomberg</p>
+          <p class="gatefold__small">invite you to celebrate their wedding<br />beneath one canopy and two traditions</p>
+          <p class="gatefold__when">June 2026 · Belmont Manor<br />Elkridge, Maryland</p>
+          <p class="gatefold__small">Garden ceremony · Cocktail hour · Dinner &amp; dancing</p>
+          <span class="gatefold__watch" aria-hidden="true">⌚</span>
+          <button class="cat cat--invite" type="button" data-cat="6" aria-label="A hidden cat! Click to find it"><svg aria-hidden="true"><use href="#cat"/></svg></button>
+        </div>
+        <div class="gatefold__door gatefold__door--l" aria-hidden="true"><span class="gatefold__seal">A</span></div>
+        <div class="gatefold__door gatefold__door--r" aria-hidden="true"><span class="gatefold__seal">J</span></div>
+      </div>
+      <div class="invite-section__actions">
+        <button class="btn btn--gold" id="openGatefold" type="button" aria-expanded="false" aria-controls="gatefold">💌 Open the invitation</button>
+      </div>
+    </section>
+
+    <!-- ===== RSVP ===== -->
+    <section class="rsvp-section" id="rsvp">
+      <div class="rsvp-section__head">
+        <h2>Kindly Reply</h2>
+        <p class="rsvp-closed">📬 RSVPs are closed — this story has its happy ending! The form is kept live so you can try it.</p>
+      </div>
+      <form class="rsvp" id="rsvpForm" novalidate>
+        <div class="field">
+          <label for="name">Your full name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="nameError" />
+          <span class="field__error" id="nameError"></span>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="emailError" />
+          <span class="field__error" id="emailError"></span>
+        </div>
+        <fieldset class="field">
+          <legend>Will you join us?</legend>
+          <label class="choice"><input type="radio" name="attend" value="yes" checked /> <span>Joyfully accepts</span></label>
+          <label class="choice"><input type="radio" name="attend" value="no" /> <span>Regretfully declines</span></label>
+        </fieldset>
+        <div class="field" id="guestsField">
+          <label for="guests">Number of guests (including you)</label>
+          <select id="guests" name="guests"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+        </div>
+        <div class="field" id="mealField">
+          <label for="meal">Dinner preference</label>
+          <select id="meal" name="meal">
+            <option value="veg">Vegetarian</option>
+            <option value="nonveg">Non-vegetarian</option>
+            <option value="vegan">Vegan</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="wish">A handwritten note for the couple</label>
+          <textarea id="wish" name="wish" rows="3" placeholder="A wish, a memory, or advice for the next chapter…"></textarea>
+        </div>
+        <button class="btn btn--red btn--big" type="submit">✉️ Send my reply</button>
+        <p class="rsvp__note">Design demo: replies are not sent anywhere.</p>
+      </form>
+      <div class="rsvp-thanks" id="rsvpThanks" hidden tabindex="-1">
+        <div class="note-card">
+          <p class="note-card__to">Dear Akshita &amp; Jack,</p>
+          <p class="note-card__body" id="thanksWish"></p>
+          <p class="note-card__from" id="thanksFrom"></p>
+        </div>
+        <p class="rsvp-thanks__msg" id="thanksMsg"></p>
+        <button class="btn btn--ghost" id="rsvpAgain" type="button">Edit reply</button>
+      </div>
+    </section>
+
+    <!-- ===== Credits ===== -->
+    <section class="credits-section">
+      <details class="credits">
+        <summary>📸 Photo credits &amp; sources</summary>
+        <p>Photographs are from Wikimedia Commons, used under the licences listed and resized for the web. Illustrations are original. The wedding photography in the original feature (by West Third Films: Amir Hamja and Sohel Ahmed) is not reproduced here — <a href="https://www.vogue.in/gallery/at-this-multicultural-wedding-the-bride-wore-a-nearly-100-year-old-navratan-necklace-and-exchanged-jaimalas-beneath-a-mandap-chuppah" target="_blank" rel="noopener">see the real wedding on Vogue India</a>.</p>
+        <ul>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Belmont_Manor,_garden_(21635978441).jpg" target="_blank" rel="noopener">Belmont Manor, garden</a> — Preservation Maryland, <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener">CC BY-SA 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Belmont_Manor,_exterior_(21005895983).jpg" target="_blank" rel="noopener">Belmont Manor, exterior</a> — Preservation Maryland, <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener">CC BY-SA 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Inner_Harbor_from_the_Baltimore_Aquarium.jpg" target="_blank" rel="noopener">Inner Harbor from the Baltimore Aquarium</a> — G. Edward Johnson, <a href="https://creativecommons.org/licenses/by/3.0" target="_blank" rel="noopener">CC BY 3.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Prayagraj_Sangam_2.jpg" target="_blank" rel="noopener">Prayagraj Sangam</a> — Rangan Datta Wiki, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_August_2017.jpg" target="_blank" rel="noopener">Brooklyn Bridge, August 2017</a> — Arild Vågen, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:2_%26_3_Pierrepont_Place.jpg" target="_blank" rel="noopener">2 &amp; 3 Pierrepont Place</a> — Beyond My Ken, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Jewish_wedding_ceremony_under_a_chuppah-Hungarian_Jewish_Museum.jpg" target="_blank" rel="noopener">Jewish wedding ceremony under a chuppah, Hungarian Jewish Museum</a> — Yair-haklai, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:1925_Kiddush_cup_(39617621095).jpg" target="_blank" rel="noopener">1925 Kiddush cup</a> — Thomas Quine, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Broken_wedding_glass_in_Jewish_home.jpg" target="_blank" rel="noopener">Broken wedding glass in Jewish home</a> — Danielrosehill, <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Indian_Wedding_Ritual_-_Jaimala_or_Varmala_(02).jpg" target="_blank" rel="noopener">Indian Wedding Ritual — Jaimala or Varmala</a> — iMahesh, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Woman_doing_Block_Printing_at_Bagru_village,_Jaipur,_India.jpg" target="_blank" rel="noopener">Block printing at Bagru village</a> — Anildiggiwal, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Alkama_Ansari_-_A_Banarasi_Saree_Weaver.jpg" target="_blank" rel="noopener">A Banarasi saree weaver</a> — Alkamagroup, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Scindia_Ghat_in_morning,_Varanasi,_Uttar_Pradesh,_India_(2012).jpg" target="_blank" rel="noopener">Scindia Ghat in morning, Varanasi</a> — travelwayoflife, <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener">CC BY-SA 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Crispy_Pani_Puri.jpg" target="_blank" rel="noopener">Crispy Pani Puri</a> — Teena Sometimes, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Bhel_puri_chat,_photographed_in_West_Bengal,_India,_September_24,_2024.jpg" target="_blank" rel="noopener">Bhel puri chat</a> — Billjones94, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Pimlico_clubhouse_and_grandstands_MD1.jpg" target="_blank" rel="noopener">Pimlico clubhouse and grandstands</a> — Acroterion, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Dhol_players.jpg" target="_blank" rel="noopener">Dhol players</a> — John Pannell, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a></li>
+        </ul>
+      </details>
+    </section>
+  </main>
+
+  <!-- ===== Lightbox ===== -->
+  <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+    <button class="lightbox__close" id="lightboxClose" type="button" aria-label="Close photo">✕</button>
+    <img id="lightboxImg" alt="" />
+    <p id="lightboxCaption"></p>
+  </dialog>
+
+  <!-- Toast for the cat game -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="site-footer__top">
+      <svg class="site-footer__emblem" aria-hidden="true"><use href="#emblem"/></svg>
+      <p class="site-footer__names">Akshita <span>&amp;</span> Jack</p>
+      <p>…and they lived happily ever after, in Brooklyn, with two cats.</p>
+      <p class="site-footer__end">The End</p>
+    </div>
+    <p class="site-footer__disclaimer">
+      Design concept inspired by Akshita Chandra &amp; Jack Bloomberg's wedding as featured in
+      <a href="https://www.vogue.in/gallery/at-this-multicultural-wedding-the-bride-wore-a-nearly-100-year-old-navratan-necklace-and-exchanged-jaimalas-beneath-a-mandap-chuppah" target="_blank" rel="noopener">Vogue India (4 November 2026)</a>.
+      Not affiliated with or endorsed by the couple. Invitation artwork here is an original illustration, not the couple's real invitation.
+    </p>
+    <div class="site-footer__bottom">
+      <p>© 2026 Wedding website demo.</p>
+      <a href="https://www.kaushikailabs.com/?utm_source=akshita-and-jack-storybook-demo&utm_medium=footer-credit&utm_campaign=client-sites"
+         target="_blank" rel="noopener"
+         aria-label="Designed and developed by Kaushik AI Labs (opens in a new tab)"
+         style="display:inline-flex;align-items:center;gap:8px;font-size:12.5px;line-height:1;color:rgba(255,255,255,.6);text-decoration:none;white-space:nowrap">
+        <span>Designed &amp; Developed by</span>
+        <svg viewBox="0 0 40 40" width="18" height="18" fill="none" aria-hidden="true" style="flex-shrink:0">
+          <path d="M13 3h14c5.5 0 10 4.5 10 10v10c0 5.5-4.5 10-10 10H17l-8.5 5.5V33.2C5.4 31.5 3 27.7 3 23V13C3 7.5 7.5 3 13 3Z" fill="#f7c948"/>
+          <path d="M13.5 10.5v19M14.5 21.5l9.5-9.5M16.5 20.5 26.5 29.5" stroke="#150f33" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="27.5" cy="10.5" r="3.4" fill="#8b5cf6" stroke="#f7c948" stroke-width="1.6"/>
+        </svg>
+        <span style="color:#fff;font-weight:600">Kaushik AI Labs</span>
+      </a>
+    </div>
+  </footer>
+
+  <canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
